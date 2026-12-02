@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El enigma de la mansión Blackwood</title>
+  <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <nav class="border fixed split-nav">
+    <div class="nav-brand">
+      <h3><a href="#inicio">Mansión Blackwood</a></h3>
+    </div>
+    <div class="collapsible">
+      <input id="collapsible1" type="checkbox" name="collapsible1">
+      <label for="collapsible1">
+        <div class="bar1"></div>
+        <div class="bar2"></div>
+        <div class="bar3"></div>
+      </label>
+      <div class="collapsible-body">
+        <ul class="inline">
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#produccion">Producción</a></li>
+          <li><a href="#juegos">Juegos</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="paper container" id="inicio">
+
+    <header class="text-center">
+      <span class="badge secondary">EXPEDIENTE POLICIAL</span>
+      <h1 class="titulo-principal">El enigma de la mansión Blackwood</h1>
+      <p>Dos detectives deben resolver un crimen dentro de una mansión.</p>
+      <div class="portada-box">
+        <img src="img/portada-blackwood.png" alt="Portada de El enigma de la mansión Blackwood" class="no-responsive img-portada">
+      </div>
+    </header>
+
+    <hr>
+
+    <section id="historia">
+      <h2>Historia del caso</h2>
+      <p>
+        Nora revisa los estantes llenos de polvo y aparta objetos viejos —como libros rotos, un león de bronce, una pipa, un abrecartas oxidado, una estatuilla de marfil y un cenicero— hasta que halla una taza de té con restos de un líquido amargo que huele a veneno. Luego registra los cajones del escritorio, deja a un lado bolígrafos sin tinta, recibos, una chequera rota, un llavero, monedas y clips, y encuentra una libreta con la clave de la caja fuerte. Al abrirla, descubre un nuevo testamento en el que Artur dejaba sin dinero a su esposa Elena.
+      </p>
+      <p>
+        Nora decide tomar el Camino A y revisa el tocador personal de Elena, donde encuentra un frasco vacío de veneno y una carta de la farmacia a su nombre. Con estas pruebas, acusa a Elena, quien confiesa haber cometido el crimen por la herencia.
+      </p>
+      <p>
+        En paralelo, Bruno busca en la oficina privada entre carpetas desordenadas, revistas, un pisapapeles de vidrio, billetes de juguete, sobres rotos, sellos usados y un cenicero lleno. Allí encuentra un pañuelo caro con iniciales y una agenda con notas sobre deudas secretas.
+      </p>
+      <p>
+        Bruno elige el Camino A y abre el cajón con llave del escritorio de Artur, hallando un registro de entradas y salidas de la noche del crimen junto a una carta que señala al mayordomo Eduard. Al ser acusado con estas evidencias, Eduard se pone nervioso y confiesa que encubrió el plan a cambio de dinero.
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="produccion">
+      <h2>Proceso de producción</h2>
+      <p>
+        Dentro del proceso creativo de la historia decidimos crear un Figma y acomodar diferentes imágenes con sus textos y caminos correspondientes para organizar toda la narrativa visual antes de pasar a código.
+      </p>
+      <div class="figma-box text-center">
+        <img src="img/figma.png" alt="Organización de imágenes, textos y caminos en Figma" class="no-responsive img-figma">
+        <p class="figma-link-wrap">
+          <a href="https://www.figma.com/board/nKN8f3MTGv6HojzRycX3Lb/Sin-t%C3%ADtulo?node-id=0-1&t=LmeWPoVzTXeoFUT4-1" target="_blank" rel="noopener noreferrer" class="paper-btn">
+            acceso con mayor vision del contenido
+          </a>
+        </p>
+      </div>
+
+      <div class="figma2-box text-center">
+        <p>
+          Aquí solo acomodamos algunos assets nuevos para el juego pero tuvimos una idea bastante clara de cómo simplificarlo y hacerlo un poco más divertido.
+        </p>
+        <img src="img/figma2.png" alt="Organización de nuevos assets e ideas del juego en Figma" class="no-responsive img-figma">
+        <p class="figma-link-wrap">
+          <a href="https://www.figma.com/design/CzOoXvxUka0kRvGWppWqql/Sin-t%C3%ADtulo?node-id=0-1&t=IA5hRi0pKj5rGGpy-1" target="_blank" rel="noopener noreferrer" class="paper-btn">
+            acceso con mayor vision del contenido
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="juegos" class="text-center">
+      <h2>Resolver el caso</h2>
+      <p>Hacé clic en jugar para iniciar.</p>
+
+      <div class="row flex-center">
+        <div class="sm-12 md-8 col">
+          <div class="card height-full">
+            <img src="img/juego2.png" alt="Previsualización de Resolver el caso" class="no-responsive img-preview-juego">
+            <div class="card-body">
+              <h3 class="card-title">Resolver el caso</h3>
+              <p class="card-text">Minijuego interactivo en p5*js.</p>
+              <a href="tpfinalparte2/index.html" target="_blank" class="paper-btn btn-secondary">
+                Jugar
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="equipo">
+      <h2>Integrantes del equipo</h2>
+      <p>Comisión 2 — Trabajo Práctico Final.</p>
+
+      <div class="row flex-center">
+        <div class="sm-12 md-6 col">
+          <div class="card height-full text-center">
+            <img src="img/viole.png" alt="Violeta Alvaro" class="no-responsive img-integrante">
+            <div class="card-body">
+              <h3 class="card-title">Violeta Alvaro</h3>
+              <p class="card-text">Legajo: 122585/6</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sm-12 md-6 col">
+          <div class="card height-full text-center">
+            <img src="img/thiago.png" alt="Thiago Carrasco Cornell" class="no-responsive img-integrante">
+            <div class="card-body">
+              <h3 class="card-title">Thiago Carrasco Cornell</h3>
+              <p class="card-text">Legajo: 122639/3</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
